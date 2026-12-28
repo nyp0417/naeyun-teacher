@@ -1,0 +1,14 @@
+{
+  "name": "박나윤 국어 선생님용",
+  "short_name": "국어 관리",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1E3A6E",
+  "theme_color": "#1E3A6E",
+  "icons": [
+    { "src": "upload-c90330de3ba225b4.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "upload-c90330de3ba225b4.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
